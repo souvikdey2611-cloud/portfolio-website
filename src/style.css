@@ -1,0 +1,53 @@
+body {
+  background-color: #f5f7fa;
+  font-family: "Oswald", sans-serif;
+  margin: 0;
+  padding: 20px;
+  background: linear-gradient(
+      rgba(255, 255, 255, 0.15),
+      rgba(255, 255, 255, 0.15)
+    ),
+    url("https://images.unsplash.com/photo-1498050108023-c5249f4df085");
+}
+
+.container {
+  width: 500px;
+  margin: 30px auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  background: #b0c4de;
+}
+
+img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+h1 {
+  margin-top: 10px;
+  color: #222;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 18px;
+}
+
+h2 {
+  margin-top: 25px;
+  color: #333;
+}
+
+ul {
+  list-style-position: inside;
+  padding: 0;
+}
+
+p {
+  line-height: 1.6;
+}
